@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" role="img" aria-label="KEV is the gate, SSVC decides, EPSS sorts" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#8a978f"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="580" rx="12" fill="#111814"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#d7e0da">KEV is the gate, SSVC decides, EPSS sorts</text>
+
+  <g fill="none" stroke="#8a978f" stroke-width="1.25">
+    <path d="M228 110H300" marker-end="url(#arrow)"/>
+    <path d="M460 110H532" marker-end="url(#arrow)"/>
+    <path d="M380 146V184" marker-end="url(#arrow)"/>
+    <path d="M300 220H265" marker-end="url(#arrow)"/>
+    <path d="M460 220H495" marker-end="url(#arrow)"/>
+    <path d="M150 256V336H190" marker-end="url(#arrow)"/>
+    <path d="M610 256V336H570" marker-end="url(#arrow)"/>
+    <path d="M380 368V396"/>
+    <path d="M99 396H636"/>
+    <path d="M99 396V420" marker-end="url(#arrow)"/>
+    <path d="M278 396V420" marker-end="url(#arrow)"/>
+    <path d="M457 396V420" marker-end="url(#arrow)"/>
+    <path d="M636 396V420" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="none" stroke="#1f2a23" stroke-width="1.25">
+    <path d="M99 476V496"/><path d="M278 476V496"/><path d="M457 476V496"/><path d="M636 476V496"/>
+  </g>
+  <path d="M712 516H744V60H380V74" fill="none" stroke="#8a978f" stroke-width="1.25" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+
+  <g stroke="#8a978f" stroke-width="1.25" fill="none">
+    <rect x="32" y="86" width="196" height="48" rx="8"/>
+    <polygon points="300,110 380,74 460,110 380,146"/>
+    <rect x="532" y="82" width="196" height="56" rx="8"/>
+    <polygon points="300,220 380,184 460,220 380,256"/>
+    <rect x="35" y="184" width="230" height="72" rx="8"/>
+    <rect x="495" y="184" width="230" height="72" rx="8"/>
+    <rect x="190" y="304" width="380" height="64" rx="8"/>
+    <rect x="203" y="420" width="150" height="56" rx="8"/>
+    <rect x="382" y="420" width="150" height="56" rx="8"/>
+    <rect x="561" y="420" width="150" height="56" rx="8"/>
+  </g>
+  <rect x="24" y="420" width="150" height="56" rx="8" fill="#3ddc84" fill-opacity="0.15" stroke="#3ddc84" stroke-width="2"/>
+  <rect x="24" y="496" width="688" height="40" rx="8" fill="#0b0f0c" stroke="#8a978f" stroke-width="1.25"/>
+
+  <g text-anchor="middle" fill="#d7e0da">
+    <text x="130" y="114">New advisory or CVE</text>
+    <text x="380" y="114">Asset affected?</text>
+    <text x="630" y="106" font-weight="600">Close with evidence</text>
+    <text x="630" y="124" font-size="11.5" fill="#8a978f">not affected, verified</text>
+    <text x="380" y="224">Listed in KEV?</text>
+    <text x="150" y="206" font-weight="600">Exploitation = Active</text>
+    <text x="150" y="226" font-size="11.5" fill="#8a978f">forensic triage if Total</text>
+    <text x="150" y="242" font-size="11.5" fill="#8a978f">and exposed or automatable</text>
+    <text x="610" y="206" font-weight="600">Exploitation from evidence</text>
+    <text x="610" y="226" font-size="11.5" fill="#8a978f">Public PoC or None</text>
+    <text x="610" y="242" font-size="11.5" fill="#8a978f">High EPSS: verify intel</text>
+    <text x="380" y="332" font-weight="600">SSVC decision tree</text>
+    <text x="380" y="352" font-size="11.5" fill="#8a978f">3 public answers + 2 from your own context</text>
+    <text x="99" y="444" font-weight="600">Act</text>
+    <text x="99" y="462" font-size="11.5">e.g. 72-hour SLA</text>
+    <text x="278" y="444" font-weight="600">Attend</text>
+    <text x="278" y="462" font-size="11.5" fill="#8a978f">e.g. 7–14 days</text>
+    <text x="457" y="444" font-weight="600">Track*</text>
+    <text x="457" y="462" font-size="11.5" fill="#8a978f">regular + monitored</text>
+    <text x="636" y="444" font-weight="600">Track</text>
+    <text x="636" y="462" font-size="11.5" fill="#8a978f">regular cycle</text>
+    <text x="368" y="520">EPSS orders the queue within each group</text>
+  </g>
+  <g font-size="11.5" fill="#8a978f">
+    <text x="390" y="170">yes</text>
+    <text x="496" y="100" text-anchor="middle">no</text>
+    <text x="282" y="210" text-anchor="middle">yes</text>
+    <text x="478" y="210" text-anchor="middle">no</text>
+    <text x="24" y="562">Dashed line: reassess when a CVE enters KEV, new exploit evidence appears, or an asset becomes internet-facing</text>
+  </g>
+</svg>
