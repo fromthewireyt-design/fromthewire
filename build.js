@@ -8,7 +8,6 @@ const SITE = {
   title: "From the Wire",
   tagline: "Grab popcorn. We're talking tech.",
   url: "https://fromthewire.dev",
-  youtube: "https://www.youtube.com/@fromthewire",
   github: "https://github.com/fromthewireyt-design/fromthewire",
 };
 
@@ -45,14 +44,6 @@ function parseFrontmatter(raw) {
   }
   return { data, body: m[2] };
 }
-
-const fmtDate = (d) =>
-  new Date(d + "T00:00:00Z").toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-    timeZone: "UTC",
-  });
 
 const readingTime = (text) =>
   Math.max(1, Math.round(text.split(/\s+/).filter(Boolean).length / 220));
@@ -101,7 +92,6 @@ function layout({ title, description, body, canonical }) {
     <nav>
       <a href="/">posts</a>
       <a href="/about/">about</a>
-      <a href="${SITE.youtube}" rel="noopener">youtube</a>
     </nav>
   </div>
 </header>
@@ -111,7 +101,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <p><span class="prompt">$</span> echo "${esc(SITE.tagline)}"</p>
-    <p class="muted">© ${new Date().getUTCFullYear()} ${esc(SITE.title)} · <a href="/rss.xml">rss</a> · <a href="${SITE.youtube}" rel="noopener">youtube</a></p>
+    <p class="muted">© ${esc(SITE.title)} · <a href="/rss.xml">rss</a></p>
   </div>
 </footer>
 </body>
@@ -149,7 +139,7 @@ for (const p of posts) {
     .map((t) => `<span class="tag">#${esc(t)}</span>`)
     .join(" ");
   const body = `<article class="post">
-  <p class="meta"><time datetime="${esc(p.date)}">${fmtDate(p.date)}</time> · ${readingTime(p.body)} min read</p>
+  <p class="meta">${readingTime(p.body)} min read</p>
   <h1>${esc(p.title)}</h1>
   ${tags ? `<p class="tags">${tags}</p>` : ""}
   <div class="content">
@@ -183,7 +173,6 @@ const list = posts.length
       .map(
         (p) => `  <li class="post-item">
     <a href="/posts/${p.slug}/">
-      <time datetime="${esc(p.date)}">${fmtDate(p.date)}</time>
       <h2>${esc(p.title)}</h2>
       ${p.description ? `<p>${esc(p.description)}</p>` : ""}
     </a>
@@ -232,7 +221,6 @@ const rssItems = posts
       <title>${esc(p.title)}</title>
       <link>${SITE.url}/posts/${p.slug}/</link>
       <guid>${SITE.url}/posts/${p.slug}/</guid>
-      <pubDate>${new Date(p.date + "T00:00:00Z").toUTCString()}</pubDate>
       <description>${esc(p.description || "")}</description>
     </item>`
   )

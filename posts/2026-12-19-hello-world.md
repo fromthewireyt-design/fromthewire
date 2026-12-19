@@ -7,7 +7,7 @@ tags: [meta]
 
 Welcome to **From the Wire**.
 
-This is the written side of the [From the Wire YouTube channel](https://www.youtube.com/@fromthewire). Same idea, different format: tech explained like a story, not like a textbook.
+This is where tech gets explained like a story, not like a textbook.
 
 ## What you'll find here
 
