@@ -16,7 +16,7 @@ tags: [networking, security]
 ---
 ```
 
-3. Commit. Cloudflare Pages rebuilds and publishes the site automatically.
+3. Commit. Cloudflare rebuilds and publishes the site automatically.
 
 Add `draft: true` to the header to keep a post unpublished.
 
@@ -33,7 +33,7 @@ npm run build
 
 The site is written to `dist/`.
 
-## Cloudflare Pages settings
+## Cloudflare settings (Workers, static assets)
 
 - Build command: `npm run build`
-- Build output directory: `dist`
+- Deploy command: `npx wrangler deploy` (reads `wrangler.jsonc`, serves `dist/`)
