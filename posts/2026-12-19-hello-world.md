@@ -11,7 +11,7 @@ This is the written side of the [From the Wire YouTube channel](https://www.yout
 
 ## What you'll find here
 
-- **Networking fundamentals.** How data actually gets from your phone to a server on the other side of the planet.
+- **Tech in general.** How the gadgets, apps and networks you use every day actually work under the hood.
 - **Cybersecurity.** How the good guys protect networks, and later, how the bad guys try to break in.
 - **The stuff in between.** Anything on the wire that's worth a closer look.
 
