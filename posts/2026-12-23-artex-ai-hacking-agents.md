@@ -141,8 +141,6 @@ I went in expecting a hacker-movie super-weapon. What I found was a very fast ro
 
 That’s still dangerous, because speed turns small gaps into big problems. But the defense isn’t magic. It starts with getting the basics right, and keeping the tools you already have tuned.
 
-If you work in a security team and you’ve seen these robots in your logs, I’d love to hear what it looked like.
-
 > “The robots got faster. The open doors stayed the same.”
 
 ## References

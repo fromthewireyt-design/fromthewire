@@ -148,8 +148,6 @@ The result is a decision you can explain. Why this one gets fixed in days. Why t
 
 So, back to that Monday morning. The alert is still there, and the scanner is still noisy. But now there’s a calmer way to decide what goes first.
 
-If you handle these queues every day, I’d love to hear what I got wrong or what you’d add.
-
 > “A score tells you how loud a signal is. A decision tells you what it means.”
 
 ## References

@@ -123,8 +123,6 @@ The internet’s locks didn’t break this month. What changed is that we learne
 
 That’s not a reason to panic. It’s a reason to stop treating post-quantum as a 2030s problem. Find your locks. Protect the long-lived secrets first. Grab the easy wins. Ask your vendors the hard questions.
 
-If you’re already working on this in your team, I’d love to hear where you started and what surprised you.
-
 > “The locks still work. It’s just a good time to start changing them.”
 
 ## References

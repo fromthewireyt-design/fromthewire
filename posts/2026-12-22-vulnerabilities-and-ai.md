@@ -100,7 +100,7 @@ And why does it hurt? Because attackers have gotten very good at hitting the few
 
 The part I can’t stop thinking about is that AI is on both sides of that race at the same time. How it plays out probably depends on who uses it better, and faster.
 
-I don’t manage vulnerability queues myself, and I don’t want to oversimplify a messy picture. This is just my read, and it’s what I share when security teams ask me about it. If you live in those queues every day, I’d love to hear what you’re seeing.
+I don’t manage vulnerability queues myself, and I don’t want to oversimplify a messy picture. This is just my read, and it’s what I share when security teams ask me about it.
 
 > “More bugs found isn’t bad news by itself. Bugs found by the wrong people first is.”
 
