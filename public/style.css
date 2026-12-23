@@ -103,3 +103,17 @@ section + section { margin-top: 36px; }
 .site-footer { border-top: 1px solid var(--line); margin-top: 64px; padding: 24px 0 40px; font-size: 0.9rem; }
 .site-footer p { margin: 4px 0; font-family: var(--mono); }
 .muted { color: var(--muted); }
+
+/* share bar */
+.share {
+  margin-top: 48px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--bg-soft); font-family: var(--mono); font-size: 0.9rem; color: var(--muted);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
+}
+.share .sep { color: var(--line); }
+.share-btn {
+  font: inherit; color: var(--green); background: none; cursor: pointer;
+  border: 1px solid var(--green-dim); border-radius: 4px; padding: 2px 8px;
+}
+.share-btn:hover { background: var(--green); color: var(--bg); }
+.share + .back { margin-top: 24px; }

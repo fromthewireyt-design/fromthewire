@@ -80,10 +80,20 @@ function layout({ title, description, body, canonical }) {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(SITE.url + canonical)}">
 <meta property="og:type" content="${canonical.startsWith("/posts/") ? "article" : "website"}">
+<meta property="og:site_name" content="${esc(SITE.title)}">
+<meta property="og:image" content="${esc(SITE.url)}/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(SITE.title)}: ${esc(SITE.tagline)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title || SITE.title)}">
+<meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:image" content="${esc(SITE.url)}/og-default.png">
 <meta name="theme-color" content="#0b0f0c">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.title)}" href="/rss.xml">
 <link rel="stylesheet" href="/style.css">
+<script src="/share.js" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -107,6 +117,27 @@ ${body}
 </body>
 </html>
 `;
+}
+
+// ---------- share links ----------
+function shareBar(p) {
+  const url = `${SITE.url}/posts/${p.slug}/`;
+  const u = encodeURIComponent(url);
+  const t = encodeURIComponent(p.title);
+  const links = [
+    ["whatsapp", `https://wa.me/?text=${encodeURIComponent(p.title + " " + url)}`],
+    ["linkedin", `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+    ["x", `https://twitter.com/intent/tweet?url=${u}&text=${t}`],
+    ["reddit", `https://www.reddit.com/submit?url=${u}&title=${t}`],
+  ]
+    .map(([name, href]) => `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${name}</a>`)
+    .join(' <span class="sep">·</span> ');
+  return `<div class="share" aria-label="Share this post">
+    <span class="prompt">&gt;</span> share:
+    <button type="button" class="share-btn" data-copy="${esc(url)}" hidden>copy link</button>
+    <button type="button" class="share-btn" data-native="${esc(url)}" data-title="${esc(p.title)}" hidden>share…</button>
+    ${links}
+  </div>`;
 }
 
 // ---------- load content ----------
@@ -145,6 +176,7 @@ for (const p of posts) {
   <div class="content">
 ${p.html}
   </div>
+  ${shareBar(p)}
   <p class="back"><a href="/">← cd ..</a></p>
 </article>`;
   write(
