@@ -118,15 +118,15 @@ In plain steps:
 
 ## 7. Same Bug, Three Stories
 
-Back to that Monday morning. Say the bug is in a VPN gateway, the box employees use to connect to the office from outside. It’s on KEV, it can be automated, it gives an attacker full control, and EPSS says 90%.
+Back to that Monday morning. Say the bug is in a popular web server, the kind of software that runs everything from public websites to small internal tools. It’s on KEV, it can be automated, it gives an attacker full control, and EPSS says 90%.
 
 Now drop it into three organizations:
 
 | Organization | Their situation | Decision |
 | --- | --- | --- |
-| Bank A | Faces the internet, every employee uses it | **Act:** patch in days, check if they were already hit |
-| Company B | Same box, but only in an isolated test lab | **Attend:** cut it off now, patch soon |
-| Company C | Testing proves the buggy feature can’t run in their setup | **Not affected:** write down the proof, check again if things change |
+| Bank A | Runs the online banking site customers use every day | **Act:** patch as fast as possible, check if they were already hit |
+| Company B | Runs a small internal test site, no real data, cut off from everything important | **Attend:** still gets fixed sooner than usual, but nobody cancels their weekend |
+| Company C | Runs the same software, but the bug lives in an optional module they never installed | **Not affected:** write down the proof, check again if things change |
 
 Same bug. Three right answers.
 
