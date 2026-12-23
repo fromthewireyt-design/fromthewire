@@ -67,7 +67,7 @@ So here’s how I see it. Artex doesn’t open new doors. It just checks every d
 
 ## 5. What Actually Stops It
 
-Here’s my favorite part. I read the advice from [US</u>](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d) and [UK](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks) government agencies and from [<u>Microsoft](https://microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse). They mostly agree: you don’t need a special anti-Artex product. You need the basics, done well and done fast.
+Here’s my favorite part. I read the advice from [US](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d) and [UK](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks) government agencies and from [Microsoft](https://microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse). They mostly agree: you don’t need a special anti-Artex product. You need the basics, done well and done fast.
 
 And honestly, these basics are on almost every security team’s to-do list I’ve seen. Planners know them. Ops folks know them. The hard part has always been finishing the list.
 
@@ -115,7 +115,7 @@ Almost every team I meet is already trying hard. They’ve bought firewalls, end
 
 It’s like buying the best lock on the market and never checking whether the door is actually closed.
 
-Even the Artex advice points this way. Microsoft suggests switching web firewalls to [prevention mode</u>](https://microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse), and the UK’s NCSC suggests checking access settings [<u>for drift](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks). In other words: use what you already have, properly.
+Even the Artex advice points this way. Microsoft suggests switching web firewalls to [prevention mode](https://microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse), and the UK’s NCSC suggests checking access settings [for drift](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks). In other words: use what you already have, properly.
 
 So check your tools on a regular schedule, against two things:
 

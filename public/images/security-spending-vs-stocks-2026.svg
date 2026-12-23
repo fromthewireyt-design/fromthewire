@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img" aria-label="Security spending is forecast to grow 12.7 percent in 2026; a cybersecurity stock index was up about 50 percent" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+<rect width="760" height="250" rx="8" fill="#111814"/>
+<text x="40" y="36" font-size="15" font-weight="700" fill="#d7e0da">Stocks ran far ahead of actual spending</text>
+<text x="40" y="58" font-size="12" fill="#8a978f">Growth in 2026</text>
+<text x="40" y="98" fill="#d7e0da">Worldwide security spending (forecast)</text>
+<rect x="40" y="108" width="152.4" height="30" rx="3" fill="#3a4740"/>
+<text x="204" y="128" fill="#d7e0da" font-weight="700">12.7%</text>
+<text x="40" y="176" fill="#d7e0da">Cybersecurity stock index (to mid-December)</text>
+<rect x="40" y="186" width="600" height="30" rx="3" fill="#3ddc84"/>
+<text x="652" y="206" fill="#3ddc84" font-weight="700">~50%</text>
+</svg>
