@@ -8,7 +8,7 @@ tags: [cybersecurity, business, industry]
 
 ## 1. Everyone’s Shopping
 
-Alright, grab your popcorn. Let’s talk tech. Well, this time, again, let’s talk about the money behind the tech.
+Alright, grab your popcorn. Let’s talk tech. Well, once again, let’s talk about the money behind the tech.
 
 Lately, my phone usually breaks the news before any headline does. Someone in a group chat with friends who work in the industry drops a link with one line: “Did you see who just got bought?”
 
