@@ -157,7 +157,12 @@ function loadDir(dir) {
 
 const posts = loadDir("posts")
   .filter((p) => String(p.draft).toLowerCase() !== "true")
-  .sort((a, b) => (a.date < b.date ? 1 : -1));
+  // Newest first. Posts from the same day use "order" (higher = newer).
+  .sort((a, b) =>
+    a.date === b.date
+      ? Number(b.order || 0) - Number(a.order || 0)
+      : a.date < b.date ? 1 : -1
+  );
 const pages = loadDir("pages");
 
 // ---------- build ----------

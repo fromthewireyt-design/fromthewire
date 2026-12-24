@@ -18,6 +18,8 @@ tags: [networking, security]
 
 3. Commit. Cloudflare rebuilds and publishes the site automatically.
 
+If two posts share a date, add `order: 1`, `order: 2` and so on. The higher number shows first.
+
 Add `draft: true` to the header to keep a post unpublished.
 
 ## Pages

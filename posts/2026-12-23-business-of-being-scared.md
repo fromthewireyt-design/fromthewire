@@ -1,6 +1,7 @@
 ---
 title: "The Business of Being Scared"
 date: 2026-12-23
+order: 3
 description: Security companies build the things that protect us, and they do well when the world gets scarier. A relaxed look at both sides of that, and how to tell help from hype.
 tags: [cybersecurity, business, ai]
 ---

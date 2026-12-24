@@ -1,6 +1,7 @@
 ---
 title: "SSVC, EPSS, and KEV: From Noise to Decisions"
 date: 2026-12-19
+order: 2
 description: Why a 9.8 severity score isn't automatically urgent, and how KEV, EPSS, and SSVC help you decide what actually goes first.
 tags: [cybersecurity, vulnerability-management]
 ---

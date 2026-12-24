@@ -1,6 +1,7 @@
 ---
 title: "The Locks Aren't Broken. But Someone Just Found the Blueprints."
 date: 2026-12-23
+order: 2
 description: AI just found weaknesses in the math that protects the internet. Here's what happened, why post-quantum cryptography suddenly matters, and where to start without panicking.
 tags: [cybersecurity, cryptography, ai]
 ---

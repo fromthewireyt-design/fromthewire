@@ -1,6 +1,7 @@
 ---
 title: "Artex: The AI Hacking Tool Everyone Keeps Asking About"
 date: 2026-12-23
+order: 1
 description: What Artex really is, why it's fast but not magic, and the everyday security basics that actually stop AI hacking agents.
 tags: [cybersecurity, ai, threat-intelligence]
 ---

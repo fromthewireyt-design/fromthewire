@@ -1,6 +1,7 @@
 ---
 title: Hello, World. Packet Received.
 date: 2026-12-19
+order: 1
 description: The very first post on From the Wire. What this place is, and what's coming next.
 tags: [meta]
 ---
