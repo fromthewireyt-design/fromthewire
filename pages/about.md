@@ -27,6 +27,8 @@ I've never sat in the ops chair myself. But I get to hear what keeps both sides 
 - Product pitches. No brand gets a free ad.
 - Names of the organizations I meet. What's said in those rooms stays there. Only the lessons travel.
 
+Got a thought, a correction, or a topic you'd like me to dig into? [Tell me here](https://docs.google.com/forms/d/e/1FAIpQLSc9o1MpkBBHNgBEZC28cC9UwlwZpNppIqlChUWt-GNtJJGUJw/viewform). It's private, so only I can see it.
+
 Everything here is my personal take, not the official view of anyone I work with.
 
 Grab popcorn. We're talking tech.

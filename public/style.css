@@ -117,3 +117,11 @@ section + section { margin-top: 36px; }
 }
 .share-btn:hover { background: var(--green); color: var(--bg); }
 .share + .back { margin-top: 24px; }
+
+/* feedback note */
+.feedback {
+  margin-top: 12px; padding: 12px 16px; border: 1px dashed var(--line); border-radius: 8px;
+  font-family: var(--mono); font-size: 0.9rem; color: var(--muted);
+}
+.feedback a { color: var(--green); }
+.feedback .hint { color: var(--muted); opacity: 0.8; }

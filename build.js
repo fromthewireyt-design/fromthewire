@@ -119,6 +119,8 @@ ${body}
 `;
 }
 
+const FEEDBACK_URL = "https://docs.google.com/forms/d/e/1FAIpQLSc9o1MpkBBHNgBEZC28cC9UwlwZpNppIqlChUWt-GNtJJGUJw/viewform";
+
 // ---------- share links ----------
 function shareBar(p) {
   const url = `${SITE.url}/posts/${p.slug}/`;
@@ -182,6 +184,11 @@ for (const p of posts) {
 ${p.html}
   </div>
   ${shareBar(p)}
+  <div class="feedback">
+    <span class="prompt">&gt;</span> got feedback? a thought, a correction, or a topic idea?
+    <a href="${FEEDBACK_URL}" target="_blank" rel="noopener noreferrer">tell me here</a>
+    <span class="hint">(private, only I can see it)</span>
+  </div>
   <p class="back"><a href="/">← cd ..</a></p>
 </article>`;
   write(
