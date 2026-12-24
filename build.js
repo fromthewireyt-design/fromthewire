@@ -180,6 +180,7 @@ for (const p of posts) {
   const body = `<article class="post">
   <p class="meta">${readingTime(p.body)} min read</p>
   <h1>${esc(p.title)}</h1>
+  ${p.subtitle ? `<p class="subtitle">${esc(p.subtitle)}</p>` : ""}
   ${tags ? `<p class="tags">${tags}</p>` : ""}
   <div class="content">
 ${p.html}
