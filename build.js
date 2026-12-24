@@ -119,6 +119,7 @@ ${body}
 `;
 }
 
+const FEEDBACK_ARTICLE_FIELD = "2077877942"; // "Which article is this about?"
 const FEEDBACK_URL = "https://docs.google.com/forms/d/e/1FAIpQLSc9o1MpkBBHNgBEZC28cC9UwlwZpNppIqlChUWt-GNtJJGUJw/viewform";
 
 // ---------- share links ----------
@@ -186,7 +187,7 @@ ${p.html}
   ${shareBar(p)}
   <div class="feedback">
     <span class="prompt">&gt;</span> got feedback? a thought, a correction, or a topic idea?
-    <a href="${FEEDBACK_URL}" target="_blank" rel="noopener noreferrer">tell me here</a>
+    <a href="${esc(`${FEEDBACK_URL}?usp=pp_url&entry.${FEEDBACK_ARTICLE_FIELD}=${encodeURIComponent(p.title)}`)}" target="_blank" rel="noopener noreferrer">tell me here</a>
     <span class="hint">(private, only I can see it)</span>
   </div>
   <p class="back"><a href="/">← cd ..</a></p>
